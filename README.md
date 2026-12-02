@@ -5,10 +5,6 @@
 </div>
 
 <p align="center">
-  <b>Full Stack Engineer (Frontend Focus)</b> specializing in clean architecture, state management optimization, real-time interactive systems, and scalable backend APIs.
-</p>
-
-<p align="center">
   <a href="https://ramadan.abohmaid.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0051C3?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IndoaXRlIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDEwIDEwQTEwIDEwIDAgMCAwIDEyIDJ6bTYuOTMgNmgtMi45NWExNS42NSAxNS42NSAwIDAgMC0xLjM4LTMuNTZBOC4wMyA4LjAzIDAgMCAxIDE4LjkzIDh6TTEyIDQuMDdjLjgzIDEuMiAxLjUgMi41OSAxLjk1IDMuOTNoLTMuOWMuNDUtMS4zNCAxLjEyLTIuNzMgMS45NS0z.jkzem0tNy43NCA5LjkzYTcuODIgNy44MiAwIDAgMSAwLTRoMy4xMWExNy40IDE3LjQgMCAwIDAgMCA0em0uODEgMmgyLjk1YTE1LjY1IDE1LjY1IDAgMCAwIDEuMzggMy41NkE4LjAzIDguMDMgMCAwIDEgNS4wNyAxNnptMi45NS04SDUuMDdhOC4wMyA4LjAzIDAgMCAxIDMuNS0zLjU2QTE1LjY1IDE1LjY1IDAgMCAwIDguMDIgOHpNMTIgMTkuOTNjLS44My0xLjItMS41LTIuNTktMS45NS0z.jkzaDMuOWMtLjQ1IDEuMzQtMS4xMiAyLjczLTEuOTUgMy45M3ptMi40NS01LjkzaC00LjlhMTUuNCAxNS40IDAgMCAxIDAtNGg0LjlhMTUuNCAxNS40IDAgMCAxIDAgNHptLjUzIDUuNDlhMTUuNjUgMTUuNjUgMCAwIDAgMS4zOC0zLjU2aDIuOTVhOC4wMyA4LjAzIDAgMCAxLTMuNSAzLjU2ek0xNi42MyAxNGExNy40IDE3LjQgMCAwIDAgMC00aDMuMTFhNy44MiA3LjgyIDAgMCAxIDAgNHoiLz48L3N2Zz4=" alt="Portfolio"></a>
   <a href="mailto:ahmedabohmaid.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://linkedin.com/in/ahmed-abohmaid"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
